@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #2563eb;
+  --color-primary-contrast: #ffffff;
+  --color-primary-hover: #1d4ed8;
+  --color-bg: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-text: #1e293b;
+  --color-muted: #64748b;
+  --color-border: #cbd5e1;
+  --color-progress-bg: #e2e8f0;
+  --color-info-bg: #eff6ff;
+  --color-info-border: #93c5fd;
+  --color-success-bg: #f0fdf4;
+  --color-success-border: #16a34a;
+  --color-muted-bg: #f8fafc;
+  --color-error-bg: #fef2f2;
+  --color-error: #dc2626;
+  --font-heading: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --radius: 0.75rem;
+}
